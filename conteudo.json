@@ -1,0 +1,22 @@
+{
+  "aviso": "Plantão 24h todos os dias",
+  "topo_foto": "img/topo.jpg",
+  "topo_texto": "Consultas, vacinas, exames e cirurgias no mesmo lugar, com plantão 24 horas e uma equipe que trata o seu pet pelo nome.",
+  "foto_cachorro": "img/cachorro.jpg",
+  "foto_gato": "img/gato.jpg",
+  "pacientes": [
+    { "foto": "img/bento.jpg", "nome": "Bento · 3 anos", "descricao": "Cachorro caramelo correndo na beira do mar" },
+    { "foto": "img/nina.jpg", "nome": "Nina · 4 meses", "descricao": "Filhote de gato levantando a pata" },
+    { "foto": "img/fred-e-lola.jpg", "nome": "Fred e Lola", "descricao": "Dois cachorros pequenos correndo juntos" },
+    { "foto": "img/laranjinha.jpg", "nome": "Laranjinha · 6 anos", "descricao": "Gato laranja deitado olhando para cima" },
+    { "foto": "img/pipoca.jpg", "nome": "Pipoca · 5 anos", "descricao": "Border collie sorrindo" },
+    { "foto": "img/toddy.jpg", "nome": "Toddy · 2 meses", "descricao": "Filhote de cachorro deitado" },
+    { "foto": "img/mia.jpg", "nome": "Mia · 1 ano", "descricao": "Gato rajado sentado" },
+    { "foto": "img/mel.jpg", "nome": "Mel · 8 meses", "descricao": "Golden retriever filhote olhando para a câmera" }
+  ],
+  "endereco": "Rua Exemplo · Batel, Curitiba",
+  "horarios": "Consultas de segunda a sábado, das 8h às 20h\nPlantão 24h todos os dias",
+  "email": "contato@exemplovet.example",
+  "whatsapp": "5541900000000",
+  "instagram": "https://www.instagram.com/"
+}

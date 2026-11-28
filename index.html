@@ -15,7 +15,7 @@
   <a class="pular" href="#conteudo">Pular para o conteúdo</a>
 
   <!-- Faixa de plantão -->
-  <div class="plantao"><span class="ponto"></span>Plantão 24h todos os dias · <a data-link="whatsapp" href="#" target="_blank" rel="noopener">Emergência pelo WhatsApp</a></div>
+  <div class="plantao"><span class="ponto"></span><span data-campo="aviso">Plantão 24h todos os dias</span> · <a data-link="whatsapp" href="#" target="_blank" rel="noopener">Emergência pelo WhatsApp</a></div>
 
   <header class="header" id="header">
     <div class="wrap nav">
@@ -43,7 +43,7 @@
         <div class="hero-texto" data-entrar>
           <p class="selo">Clínica veterinária · Curitiba</p>
           <h1>Cuidado de verdade para <em>cães e gatos</em>, do filhote ao idoso.</h1>
-          <p class="hero-sub">Consultas, vacinas, exames e cirurgias no mesmo lugar, com plantão 24 horas e uma equipe que trata o seu pet pelo nome.</p>
+          <p class="hero-sub" data-campo="topo_texto">Consultas, vacinas, exames e cirurgias no mesmo lugar, com plantão 24 horas e uma equipe que trata o seu pet pelo nome.</p>
           <div class="hero-botoes">
             <a href="#contato" class="btn btn-cheio">Agendar consulta</a>
             <a href="#servicos" class="btn btn-linha">Ver serviços</a>
@@ -57,7 +57,7 @@
 
         <div class="hero-visual" data-entrar>
           <div class="hero-foto">
-            <img src="https://images.unsplash.com/photo-1644675272883-0c4d582528d8?auto=format&fit=crop&w=1000&q=80" alt="Veterinário fazendo carinho em um corgi na mesa de atendimento" />
+            <img data-foto-campo="topo_foto" src="img/topo.jpg" alt="Veterinário fazendo carinho em um corgi na mesa de atendimento" />
           </div>
           <!-- Cachorro que espia: os olhos seguem o mouse e o rabo abana -->
           <svg class="cao-espia" id="caoEspia" viewBox="0 0 220 170" aria-hidden="true">
@@ -163,8 +163,8 @@
           </div>
         </div>
         <div class="especie-visual">
-          <img class="especie-foto ativo" data-foto="cao" src="https://images.unsplash.com/photo-1561037404-61cd46aa615b?auto=format&fit=crop&w=900&q=80" alt="Cachorro de pelo curto olhando para a câmera" loading="lazy" />
-          <img class="especie-foto" data-foto="gato" src="https://images.unsplash.com/photo-1514888286974-6c03e2ca1dba?auto=format&fit=crop&w=900&q=80" alt="Gato preto e branco apoiado numa caixa" loading="lazy" />
+          <img class="especie-foto ativo" data-foto="cao" data-foto-campo="foto_cachorro" src="img/cachorro.jpg" alt="Cachorro de pelo curto olhando para a câmera" loading="lazy" />
+          <img class="especie-foto" data-foto="gato" data-foto-campo="foto_gato" src="img/gato.jpg" alt="Gato preto e branco apoiado numa caixa" loading="lazy" />
         </div>
       </div>
     </section>
@@ -248,15 +248,15 @@
           </div>
           <a class="btn btn-linha" data-link="instagram" href="#" target="_blank" rel="noopener">Ver no Instagram</a>
         </div>
-        <div class="pacientes">
-          <figure class="paciente"><img src="https://images.unsplash.com/photo-1530281700549-e82e7bf110d6?auto=format&fit=crop&w=700&q=75" alt="Cachorro caramelo correndo na beira do mar" loading="lazy" /><span class="nome">Bento · 3 anos</span></figure>
-          <figure class="paciente"><img src="https://images.unsplash.com/photo-1592194996308-7b43878e84a6?auto=format&fit=crop&w=600&q=75" alt="Filhote de gato levantando a pata" loading="lazy" /><span class="nome">Nina · 4 meses</span></figure>
-          <figure class="paciente"><img src="https://images.unsplash.com/photo-1548199973-03cce0bbc87b?auto=format&fit=crop&w=600&q=75" alt="Dois cachorros pequenos correndo juntos" loading="lazy" /><span class="nome">Fred e Lola</span></figure>
-          <figure class="paciente"><img src="https://images.unsplash.com/photo-1573865526739-10659fec78a5?auto=format&fit=crop&w=600&q=75" alt="Gato laranja deitado olhando para cima" loading="lazy" /><span class="nome">Laranjinha · 6 anos</span></figure>
-          <figure class="paciente"><img src="https://images.unsplash.com/photo-1503256207526-0d5d80fa2f47?auto=format&fit=crop&w=700&q=75" alt="Border collie sorrindo" loading="lazy" /><span class="nome">Pipoca · 5 anos</span></figure>
-          <figure class="paciente"><img src="https://images.unsplash.com/photo-1596797882870-8c33deeac224?auto=format&fit=crop&w=600&q=75" alt="Filhote de cachorro deitado" loading="lazy" /><span class="nome">Toddy · 2 meses</span></figure>
-          <figure class="paciente"><img src="https://images.unsplash.com/photo-1529778873920-4da4926a72c2?auto=format&fit=crop&w=600&q=75" alt="Gato rajado sentado" loading="lazy" /><span class="nome">Mia · 1 ano</span></figure>
-          <figure class="paciente"><img src="https://images.unsplash.com/photo-1599692392256-2d084495fe15?auto=format&fit=crop&w=600&q=75" alt="Golden retriever filhote olhando para a câmera" loading="lazy" /><span class="nome">Mel · 8 meses</span></figure>
+        <div class="pacientes" id="listaPacientes">
+          <figure class="paciente"><img src="img/bento.jpg" alt="Cachorro caramelo correndo na beira do mar" loading="lazy" /><span class="nome">Bento · 3 anos</span></figure>
+          <figure class="paciente"><img src="img/nina.jpg" alt="Filhote de gato levantando a pata" loading="lazy" /><span class="nome">Nina · 4 meses</span></figure>
+          <figure class="paciente"><img src="img/fred-e-lola.jpg" alt="Dois cachorros pequenos correndo juntos" loading="lazy" /><span class="nome">Fred e Lola</span></figure>
+          <figure class="paciente"><img src="img/laranjinha.jpg" alt="Gato laranja deitado olhando para cima" loading="lazy" /><span class="nome">Laranjinha · 6 anos</span></figure>
+          <figure class="paciente"><img src="img/pipoca.jpg" alt="Border collie sorrindo" loading="lazy" /><span class="nome">Pipoca · 5 anos</span></figure>
+          <figure class="paciente"><img src="img/toddy.jpg" alt="Filhote de cachorro deitado" loading="lazy" /><span class="nome">Toddy · 2 meses</span></figure>
+          <figure class="paciente"><img src="img/mia.jpg" alt="Gato rajado sentado" loading="lazy" /><span class="nome">Mia · 1 ano</span></figure>
+          <figure class="paciente"><img src="img/mel.jpg" alt="Golden retriever filhote olhando para a câmera" loading="lazy" /><span class="nome">Mel · 8 meses</span></figure>
         </div>
       </div>
     </section>
@@ -307,9 +307,10 @@
           <p class="rotulo rotulo-claro">Contato</p>
           <h2>Agende a consulta do seu pet.</h2>
           <ul class="contato-lista">
-            <li><span>Endereço</span>Rua Exemplo · Batel, Curitiba</li>
-            <li><span>Horários</span>Consultas de segunda a sábado, das 8h às 20h<br />Plantão 24h todos os dias</li>
-            <li><span>E-mail</span>contato@exemplovet.example</li>
+            <li><span>Endereço</span><b data-campo="endereco">Rua Exemplo · Batel, Curitiba</b></li>
+            <li><span>Horários</span><b data-campo="horarios" class="quebra">Consultas de segunda a sábado, das 8h às 20h
+Plantão 24h todos os dias</b></li>
+            <li><span>E-mail</span><b data-campo="email">contato@exemplovet.example</b></li>
           </ul>
           <div class="mapa"><iframe title="Mapa da região da clínica" src="https://www.google.com/maps?q=Batel,+Curitiba+-+PR&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe></div>
         </div>

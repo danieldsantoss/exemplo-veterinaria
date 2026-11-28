@@ -1,0 +1,78 @@
+# Painel de edição (Pages CMS): https://app.pagescms.org
+# Cada campo abaixo aparece no painel com o nome e a explicação em português.
+
+media:
+  input: img
+  output: /img
+
+content:
+  - name: site
+    label: Conteúdo do site
+    type: file
+    path: conteudo.json
+    format: json
+    fields:
+      - name: aviso
+        label: Aviso da faixa do topo
+        type: string
+        description: Frase da faixa escura no alto do site. Ex.: "Fechado no feriado de 15/11".
+
+      - name: topo_foto
+        label: Foto do topo
+        type: image
+        description: Aparece ao lado do título, na primeira tela. Use foto em pé ou quadrada, de boa qualidade (até 300 KB).
+
+      - name: topo_texto
+        label: Texto do topo
+        type: text
+        description: Frase embaixo do título principal.
+
+      - name: foto_cachorro
+        label: Foto do cachorro
+        type: image
+        description: Aparece no círculo da seção "Cão ou gato?" quando a pessoa escolhe Cachorro. Use foto quadrada.
+
+      - name: foto_gato
+        label: Foto do gato
+        type: image
+        description: Aparece no mesmo círculo quando a pessoa escolhe Gato. Use foto quadrada.
+
+      - name: pacientes
+        label: Pacientes do mês
+        type: object
+        list: true
+        description: Fotos da seção "Clientes de quatro patas". Use 4 ou 8 fotos para a grade ficar completa.
+        fields:
+          - name: foto
+            label: Foto do pet
+            type: image
+          - name: nome
+            label: Nome e idade
+            type: string
+            description: Ex.: "Thor · 2 anos". Aparece ao passar o mouse na foto.
+          - name: descricao
+            label: Descrição da foto
+            type: string
+            description: Uma frase sobre a foto (ajuda no Google). Ex.: "Labrador sentado no jardim".
+
+      - name: endereco
+        label: Endereço
+        type: string
+
+      - name: horarios
+        label: Horários
+        type: text
+        description: Uma linha para cada horário.
+
+      - name: email
+        label: E-mail
+        type: string
+
+      - name: whatsapp
+        label: WhatsApp
+        type: string
+        description: Só números, com 55 e o DDD. Ex.: 5541999998888. É o número de todos os botões de WhatsApp do site.
+
+      - name: instagram
+        label: Link do Instagram
+        type: string

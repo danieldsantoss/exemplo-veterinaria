@@ -5,9 +5,33 @@ const CONFIG = {
   mensagem: "Olá! Vi o site e quero agendar uma consulta para o meu pet.",
 };
 const linkZap = (t) => `https://wa.me/${CONFIG.whatsapp}?text=${encodeURIComponent(t)}`;
-document.querySelectorAll('[data-link="whatsapp"]').forEach((a) => (a.href = linkZap(CONFIG.mensagem)));
-document.querySelectorAll('[data-link="instagram"]').forEach((a) => (a.href = CONFIG.instagram));
+const aplicarLinks = () => {
+  document.querySelectorAll('[data-link="whatsapp"]').forEach((a) => (a.href = linkZap(CONFIG.mensagem)));
+  document.querySelectorAll('[data-link="instagram"]').forEach((a) => (a.href = CONFIG.instagram));
+};
+aplicarLinks();
 const semMovimento = matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+/* ===== Conteúdo editável pelo painel (conteudo.json, editado no Pages CMS) =====
+   Se o arquivo não carregar, o site continua com o que está no HTML. */
+const caminho = (p) => String(p || "").replace(/^\/+/, ""); // o painel salva "/img/x.jpg"; o site usa "img/x.jpg"
+const escapar = (s) => String(s || "").replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+fetch("conteudo.json", { cache: "no-store" })
+  .then((r) => (r.ok ? r.json() : Promise.reject()))
+  .then((c) => {
+    document.querySelectorAll("[data-campo]").forEach((el) => { if (c[el.dataset.campo]) el.textContent = c[el.dataset.campo]; });
+    document.querySelectorAll("[data-foto-campo]").forEach((img) => { if (c[img.dataset.fotoCampo]) img.src = caminho(c[img.dataset.fotoCampo]); });
+    if (Array.isArray(c.pacientes) && c.pacientes.length) {
+      document.getElementById("listaPacientes").innerHTML = c.pacientes
+        .filter((p) => p.foto)
+        .map((p) => `<figure class="paciente"><img src="${escapar(caminho(p.foto))}" alt="${escapar(p.descricao || p.nome)}" loading="lazy" /><span class="nome">${escapar(p.nome)}</span></figure>`)
+        .join("");
+    }
+    if (c.whatsapp) CONFIG.whatsapp = String(c.whatsapp).replace(/\D/g, "");
+    if (c.instagram) CONFIG.instagram = c.instagram;
+    aplicarLinks();
+  })
+  .catch(() => {});
 
 /* ===== Topo e menu do celular ===== */
 const header = document.getElementById("header");
