@@ -1,0 +1,358 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Exemplo Vet · Clínica veterinária | Site de demonstração</title>
+  <meta name="description" content="Site de demonstração de clínica veterinária: consultas, vacinas, exames, cirurgias e plantão 24h para cães e gatos. Clínica e dados fictícios." />
+  <meta name="theme-color" content="#1d4b3a" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Nunito+Sans:wght@400;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <a class="pular" href="#conteudo">Pular para o conteúdo</a>
+
+  <!-- Faixa de plantão -->
+  <div class="plantao"><span class="ponto"></span>Plantão 24h todos os dias · <a data-link="whatsapp" href="#" target="_blank" rel="noopener">Emergência pelo WhatsApp</a></div>
+
+  <header class="header" id="header">
+    <div class="wrap nav">
+      <a href="#inicio" class="logo" aria-label="Exemplo Vet, início">
+        <svg class="logo-pata" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="20" fill="currentColor"/><g fill="#fbf6ee"><ellipse cx="20" cy="25" rx="7" ry="6"/><circle cx="11.5" cy="17" r="3.2"/><circle cx="16.5" cy="11.5" r="3.2"/><circle cx="23.5" cy="11.5" r="3.2"/><circle cx="28.5" cy="17" r="3.2"/></g></svg>
+        <span>Exemplo<b>Vet</b></span>
+      </a>
+      <nav class="menu" id="menu" aria-label="Menu principal">
+        <a href="#servicos">Serviços</a>
+        <a href="#especie">Cão ou gato</a>
+        <a href="#idade">Idade do pet</a>
+        <a href="#equipe">Equipe</a>
+        <a href="#avaliacoes">Avaliações</a>
+        <a href="#contato" class="btn btn-cheio btn-menor">Agendar consulta</a>
+      </nav>
+      <button class="menu-botao" id="menuBotao" aria-label="Abrir menu" aria-expanded="false" aria-controls="menu"><span></span><span></span><span></span></button>
+    </div>
+  </header>
+
+  <main id="conteudo">
+    <!-- ===== Início ===== -->
+    <section class="hero" id="inicio">
+      <canvas class="patinhas" id="patinhas" aria-hidden="true"></canvas>
+      <div class="wrap hero-grade">
+        <div class="hero-texto" data-entrar>
+          <p class="selo">Clínica veterinária · Curitiba</p>
+          <h1>Cuidado de verdade para <em>cães e gatos</em>, do filhote ao idoso.</h1>
+          <p class="hero-sub">Consultas, vacinas, exames e cirurgias no mesmo lugar, com plantão 24 horas e uma equipe que trata o seu pet pelo nome.</p>
+          <div class="hero-botoes">
+            <a href="#contato" class="btn btn-cheio">Agendar consulta</a>
+            <a href="#servicos" class="btn btn-linha">Ver serviços</a>
+          </div>
+          <ul class="hero-fatos">
+            <li><strong>24h</strong>plantão todos os dias</li>
+            <li><strong>4,9 ★</strong>nota dos tutores</li>
+            <li><strong>Fear Free</strong>atendimento sem estresse</li>
+          </ul>
+        </div>
+
+        <div class="hero-visual" data-entrar>
+          <div class="hero-foto">
+            <img src="https://images.unsplash.com/photo-1644675272883-0c4d582528d8?auto=format&fit=crop&w=1000&q=80" alt="Veterinário fazendo carinho em um corgi na mesa de atendimento" />
+          </div>
+          <!-- Cachorro que espia: os olhos seguem o mouse e o rabo abana -->
+          <svg class="cao-espia" id="caoEspia" viewBox="0 0 220 170" aria-hidden="true">
+            <g class="rabo"><path d="M186 120 C 210 110, 214 84, 204 70" stroke="#c98a4b" stroke-width="12" fill="none" stroke-linecap="round"/></g>
+            <ellipse cx="150" cy="140" rx="52" ry="34" fill="#d9995a"/>
+            <g class="cabeca-cao">
+              <path d="M58 52 C 40 30, 22 52, 30 88 C 36 104, 52 96, 56 82 Z" fill="#8a5a33" class="orelha-e"/>
+              <path d="M142 52 C 160 30, 178 52, 170 88 C 164 104, 148 96, 144 82 Z" fill="#8a5a33" class="orelha-d"/>
+              <ellipse cx="100" cy="88" rx="56" ry="52" fill="#e3a86a"/>
+              <ellipse cx="100" cy="112" rx="34" ry="26" fill="#f6dcbc"/>
+              <g class="olho"><ellipse cx="78" cy="80" rx="10" ry="11" fill="#fff"/><circle class="pupila" cx="78" cy="81" r="6" fill="#2a1d14"/></g>
+              <g class="olho"><ellipse cx="122" cy="80" rx="10" ry="11" fill="#fff"/><circle class="pupila" cx="122" cy="81" r="6" fill="#2a1d14"/></g>
+              <ellipse cx="100" cy="104" rx="10" ry="7" fill="#2a1d14"/>
+              <path d="M100 111 C 100 122, 88 124, 84 118 M100 111 C 100 122, 112 124, 116 118" stroke="#2a1d14" stroke-width="3" fill="none" stroke-linecap="round"/>
+              <path class="lingua" d="M93 121 Q 100 140 107 121 Z" fill="#ef7b5c"/>
+            </g>
+          </svg>
+          <div class="cartao-flutua c1"><span class="ico-redondo">✓</span><div><strong>Vacina em dia</strong><small>Lembrete pelo WhatsApp</small></div></div>
+          <div class="cartao-flutua c2"><span class="ico-redondo laranja">♥</span><div><strong>+3.200 pets</strong><small>atendidos por ano</small></div></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Serviços ===== -->
+    <section class="secao" id="servicos">
+      <div class="wrap">
+        <div class="cabeca">
+          <p class="rotulo">Serviços</p>
+          <h2>Tudo o que o seu pet precisa, num só lugar.</h2>
+          <p class="cabeca-texto">Passe o mouse (ou toque) em cada serviço para saber mais.</p>
+        </div>
+        <div class="servicos">
+          <article class="servico" tabindex="0">
+            <svg class="servico-ico" viewBox="0 0 48 48" aria-hidden="true"><path d="M14 8v12a10 10 0 0 0 20 0V8" /><circle cx="36" cy="34" r="5"/><path d="M24 30v4a8 8 0 0 0 7 7.9"/></svg>
+            <h3>Consultas</h3><p class="servico-curto">Clínica geral e check-up.</p>
+            <p class="servico-mais">Exame completo, peso, pele, dentes e orientação de alimentação. Retorno em 15 dias sem custo.</p>
+          </article>
+          <article class="servico" tabindex="0">
+            <svg class="servico-ico" viewBox="0 0 48 48" aria-hidden="true"><path d="M30 6l12 12M36 12L16 32l-6 0 0-6L30 6M10 38l-4 4M20 22l6 6"/></svg>
+            <h3>Vacinas</h3><p class="servico-curto">Protocolos para cães e gatos.</p>
+            <p class="servico-mais">V10, V5, antirrábica, gripe e giárdia, com carteirinha digital e lembrete da próxima dose.</p>
+          </article>
+          <article class="servico" tabindex="0">
+            <svg class="servico-ico" viewBox="0 0 48 48" aria-hidden="true"><path d="M18 6h12M20 6v14L9 38a3 3 0 0 0 3 4h24a3 3 0 0 0 3-4L28 20V6M14 30h20"/></svg>
+            <h3>Exames</h3><p class="servico-curto">Laboratório e imagem.</p>
+            <p class="servico-mais">Hemograma, ultrassom e raio-x na própria clínica. A maioria dos resultados sai no mesmo dia.</p>
+          </article>
+          <article class="servico" tabindex="0">
+            <svg class="servico-ico" viewBox="0 0 48 48" aria-hidden="true"><path d="M8 40L32 16M28 12l8 8 6-6-8-8zM14 34l-6 6"/><circle cx="14" cy="14" r="4"/></svg>
+            <h3>Cirurgias</h3><p class="servico-curto">Castração e procedimentos.</p>
+            <p class="servico-mais">Centro cirúrgico com anestesia inalatória e monitoramento do começo ao fim da cirurgia.</p>
+          </article>
+          <article class="servico" tabindex="0">
+            <svg class="servico-ico" viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="17"/><path d="M24 14v10l7 5"/></svg>
+            <h3>Plantão 24h</h3><p class="servico-curto">Emergência a qualquer hora.</p>
+            <p class="servico-mais">Veterinário na clínica de madrugada, fins de semana e feriados, com internação acompanhada.</p>
+          </article>
+          <article class="servico" tabindex="0">
+            <svg class="servico-ico" viewBox="0 0 48 48" aria-hidden="true"><path d="M10 20c0-8 6-12 14-12s14 4 14 12v6c0 8-6 14-14 14S10 34 10 26z"/><path d="M18 24h12M24 18v12"/></svg>
+            <h3>Odontologia</h3><p class="servico-curto">Limpeza e tratamento.</p>
+            <p class="servico-mais">Tártaro, extrações e prevenção do mau hálito, com ultrassom odontológico.</p>
+          </article>
+          <article class="servico" tabindex="0">
+            <svg class="servico-ico" viewBox="0 0 48 48" aria-hidden="true"><path d="M24 42s-15-9-15-21a8 8 0 0 1 15-4 8 8 0 0 1 15 4c0 12-15 21-15 21z"/></svg>
+            <h3>Cardiologia</h3><p class="servico-curto">Coração e pressão.</p>
+            <p class="servico-mais">Eletrocardiograma e ecocardiograma, indicados também antes de cirurgias em pets idosos.</p>
+          </article>
+          <article class="servico" tabindex="0">
+            <svg class="servico-ico" viewBox="0 0 48 48" aria-hidden="true"><path d="M8 30c4-6 10-6 16 0s12 6 16 0M8 18c4-6 10-6 16 0s12 6 16 0"/></svg>
+            <h3>Banho e tosa</h3><p class="servico-curto">Higiene com carinho.</p>
+            <p class="servico-mais">Produtos hipoalergênicos e secagem sem barulho, com atenção especial para gatos.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Cão ou gato ===== -->
+    <section class="secao secao-verde" id="especie">
+      <div class="wrap especie">
+        <div>
+          <p class="rotulo rotulo-claro">Cão ou gato?</p>
+          <h2>Cada um tem o seu jeito de ser cuidado.</h2>
+          <div class="troca" role="tablist" aria-label="Escolher espécie">
+            <button class="troca-op ativo" role="tab" aria-selected="true" data-especie="cao">Cachorro</button>
+            <button class="troca-op" role="tab" aria-selected="false" data-especie="gato">Gato</button>
+            <span class="troca-fundo" aria-hidden="true"></span>
+          </div>
+          <div class="especie-conteudo" data-painel="cao">
+            <ul class="dicas">
+              <li><b>Vacinas:</b> V10 a partir de 45 dias e reforço todo ano.</li>
+              <li><b>Vermífugo:</b> a cada 3 meses, conforme a rotina de passeios.</li>
+              <li><b>Check-up:</b> uma vez por ano; duas a partir dos 7 anos.</li>
+              <li><b>Atenção:</b> carrapatos, tártaro e peso.</li>
+            </ul>
+          </div>
+          <div class="especie-conteudo" data-painel="gato" hidden>
+            <ul class="dicas">
+              <li><b>Vacinas:</b> V5 a partir de 60 dias e antirrábica com 4 meses.</li>
+              <li><b>Água:</b> fonte ou várias tigelas ajudam a proteger os rins.</li>
+              <li><b>Check-up:</b> anual, mesmo para gatos que não saem de casa.</li>
+              <li><b>Atenção:</b> mudanças no xixi, no apetite e no humor.</li>
+            </ul>
+          </div>
+        </div>
+        <div class="especie-visual">
+          <img class="especie-foto ativo" data-foto="cao" src="https://images.unsplash.com/photo-1561037404-61cd46aa615b?auto=format&fit=crop&w=900&q=80" alt="Cachorro de pelo curto olhando para a câmera" loading="lazy" />
+          <img class="especie-foto" data-foto="gato" src="https://images.unsplash.com/photo-1514888286974-6c03e2ca1dba?auto=format&fit=crop&w=900&q=80" alt="Gato preto e branco apoiado numa caixa" loading="lazy" />
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Calculadora de idade ===== -->
+    <section class="secao" id="idade">
+      <div class="wrap idade">
+        <div>
+          <p class="rotulo">Calculadora</p>
+          <h2>Quantos anos o seu pet teria se fosse gente?</h2>
+          <p class="cabeca-texto">Escolha a espécie, o porte e a idade. A conta segue a tabela usada por veterinários.</p>
+          <form class="calc" id="calc">
+            <label>Espécie
+              <select name="especie"><option value="cao">Cachorro</option><option value="gato">Gato</option></select>
+            </label>
+            <label class="calc-porte">Porte
+              <select name="porte"><option value="p">Pequeno (até 10 kg)</option><option value="m" selected>Médio (10 a 25 kg)</option><option value="g">Grande (mais de 25 kg)</option></select>
+            </label>
+            <label>Idade: <output id="idadeTexto">5 anos</output>
+              <input type="range" name="anos" min="1" max="18" value="5" />
+            </label>
+          </form>
+        </div>
+        <div class="resultado" aria-live="polite">
+          <div class="resultado-circulo">
+            <span class="resultado-num" id="resultadoNum">36</span>
+            <span class="resultado-rotulo">anos humanos</span>
+          </div>
+          <p class="resultado-fase" id="resultadoFase">Adulto: hora de manter o check-up em dia.</p>
+          <a href="#contato" class="btn btn-cheio">Agendar check-up</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Números ===== -->
+    <section class="numeros-faixa" aria-label="A clínica em números">
+      <div class="wrap numeros">
+        <div><strong data-contar="12">0</strong><span>anos de clínica</span></div>
+        <div><strong data-contar="3200" data-mais>0</strong><span>pets atendidos por ano</span></div>
+        <div><strong data-contar="9">0</strong><span>veterinários</span></div>
+        <div><strong data-contar="24" data-sufixo="h">0</strong><span>de plantão</span></div>
+      </div>
+    </section>
+
+    <!-- ===== Equipe ===== -->
+    <section class="secao" id="equipe">
+      <div class="wrap">
+        <div class="cabeca">
+          <p class="rotulo">Equipe</p>
+          <h2>Quem cuida do seu pet.</h2>
+          <p class="cabeca-texto">Passe o mouse no cartão para ver a formação de cada um.</p>
+        </div>
+        <div class="equipe">
+          <article class="membro" tabindex="0"><div class="membro-giro">
+            <div class="membro-frente"><span class="avatar" style="--c:#cfe8dc">AE</span><h3>Dra. Ana Exemplo</h3><p>Clínica geral e felinos</p></div>
+            <div class="membro-verso"><h3>Dra. Ana Exemplo</h3><p>Medicina Veterinária, Universidade Exemplo. Especialização em medicina felina.</p><small>CRMV-PR 00000 (fictício)</small></div>
+          </div></article>
+          <article class="membro" tabindex="0"><div class="membro-giro">
+            <div class="membro-frente"><span class="avatar" style="--c:#fde3d8">BE</span><h3>Dr. Bruno Exemplo</h3><p>Cirurgia e ortopedia</p></div>
+            <div class="membro-verso"><h3>Dr. Bruno Exemplo</h3><p>Residência em cirurgia de pequenos animais. Mais de 2 mil cirurgias.</p><small>CRMV-PR 00001 (fictício)</small></div>
+          </div></article>
+          <article class="membro" tabindex="0"><div class="membro-giro">
+            <div class="membro-frente"><span class="avatar" style="--c:#e6e1f9">CE</span><h3>Dra. Carla Exemplo</h3><p>Cardiologia</p></div>
+            <div class="membro-verso"><h3>Dra. Carla Exemplo</h3><p>Pós-graduação em cardiologia veterinária. Ecocardiograma e eletro.</p><small>CRMV-PR 00002 (fictício)</small></div>
+          </div></article>
+          <article class="membro" tabindex="0"><div class="membro-giro">
+            <div class="membro-frente"><span class="avatar" style="--c:#fff1c7">DE</span><h3>Dr. Diego Exemplo</h3><p>Emergência e plantão</p></div>
+            <div class="membro-verso"><h3>Dr. Diego Exemplo</h3><p>Especialista em terapia intensiva. Coordena o plantão 24h.</p><small>CRMV-PR 00003 (fictício)</small></div>
+          </div></article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Pacientes ===== -->
+    <section class="secao secao-creme" id="pacientes">
+      <div class="wrap">
+        <div class="cabeca cabeca-linha">
+          <div>
+            <p class="rotulo">Nossos pacientes</p>
+            <h2>Clientes de quatro patas.</h2>
+          </div>
+          <a class="btn btn-linha" data-link="instagram" href="#" target="_blank" rel="noopener">Ver no Instagram</a>
+        </div>
+        <div class="pacientes">
+          <figure class="paciente"><img src="https://images.unsplash.com/photo-1530281700549-e82e7bf110d6?auto=format&fit=crop&w=700&q=75" alt="Cachorro caramelo correndo na beira do mar" loading="lazy" /><span class="nome">Bento · 3 anos</span></figure>
+          <figure class="paciente"><img src="https://images.unsplash.com/photo-1592194996308-7b43878e84a6?auto=format&fit=crop&w=600&q=75" alt="Filhote de gato levantando a pata" loading="lazy" /><span class="nome">Nina · 4 meses</span></figure>
+          <figure class="paciente"><img src="https://images.unsplash.com/photo-1548199973-03cce0bbc87b?auto=format&fit=crop&w=600&q=75" alt="Dois cachorros pequenos correndo juntos" loading="lazy" /><span class="nome">Fred e Lola</span></figure>
+          <figure class="paciente"><img src="https://images.unsplash.com/photo-1573865526739-10659fec78a5?auto=format&fit=crop&w=600&q=75" alt="Gato laranja deitado olhando para cima" loading="lazy" /><span class="nome">Laranjinha · 6 anos</span></figure>
+          <figure class="paciente"><img src="https://images.unsplash.com/photo-1503256207526-0d5d80fa2f47?auto=format&fit=crop&w=700&q=75" alt="Border collie sorrindo" loading="lazy" /><span class="nome">Pipoca · 5 anos</span></figure>
+          <figure class="paciente"><img src="https://images.unsplash.com/photo-1596797882870-8c33deeac224?auto=format&fit=crop&w=600&q=75" alt="Filhote de cachorro deitado" loading="lazy" /><span class="nome">Toddy · 2 meses</span></figure>
+          <figure class="paciente"><img src="https://images.unsplash.com/photo-1529778873920-4da4926a72c2?auto=format&fit=crop&w=600&q=75" alt="Gato rajado sentado" loading="lazy" /><span class="nome">Mia · 1 ano</span></figure>
+          <figure class="paciente"><img src="https://images.unsplash.com/photo-1599692392256-2d084495fe15?auto=format&fit=crop&w=600&q=75" alt="Golden retriever filhote olhando para a câmera" loading="lazy" /><span class="nome">Mel · 8 meses</span></figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Avaliações ===== -->
+    <section class="secao" id="avaliacoes">
+      <div class="wrap">
+        <div class="cabeca cabeca-linha">
+          <div>
+            <p class="rotulo">Avaliações</p>
+            <h2>O que os tutores dizem.</h2>
+          </div>
+          <div class="aval-setas">
+            <button class="seta" id="avalAnt" aria-label="Avaliação anterior">←</button>
+            <button class="seta" id="avalProx" aria-label="Próxima avaliação">→</button>
+          </div>
+        </div>
+        <div class="avaliacoes" id="avaliacoes-lista">
+          <article class="avaliacao"><span class="estrelas" aria-label="5 estrelas">★★★★★</span><p>"Levei a Nina de madrugada e fomos atendidas na hora. Explicaram tudo com muita calma."</p><footer><b>Júlia S.</b> · tutora da Nina</footer></article>
+          <article class="avaliacao"><span class="estrelas" aria-label="5 estrelas">★★★★★</span><p>"O Bento morre de medo de veterinário, mas aqui ele entra abanando o rabo."</p><footer><b>Marcos R.</b> · tutor do Bento</footer></article>
+          <article class="avaliacao"><span class="estrelas" aria-label="5 estrelas">★★★★★</span><p>"A castração da Mia foi tranquila e mandaram fotos dela acordando da anestesia."</p><footer><b>Paula T.</b> · tutora da Mia</footer></article>
+          <article class="avaliacao"><span class="estrelas" aria-label="5 estrelas">★★★★★</span><p>"Gosto do lembrete das vacinas no WhatsApp. Nunca mais atrasei nenhuma."</p><footer><b>André L.</b> · tutor da Mel</footer></article>
+          <article class="avaliacao"><span class="estrelas" aria-label="5 estrelas">★★★★★</span><p>"A Dra. Carla descobriu o problema no coração do Fred cedo. Hoje ele está ótimo."</p><footer><b>Renata P.</b> · tutora do Fred</footer></article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Perguntas ===== -->
+    <section class="secao secao-creme" id="perguntas">
+      <div class="wrap perguntas">
+        <div>
+          <p class="rotulo">Dúvidas</p>
+          <h2>Perguntas frequentes.</h2>
+        </div>
+        <div class="acordeao">
+          <details open><summary>Preciso agendar ou posso ir direto?</summary><p>Consultas são agendadas. Emergências são atendidas na hora, a qualquer horário.</p></details>
+          <details><summary>Vocês atendem gatos com medo?</summary><p>Sim. Temos sala só para gatos e seguimos práticas de atendimento sem estresse.</p></details>
+          <details><summary>Aceitam plano de saúde pet?</summary><p>Atendemos os principais planos. Pergunte no WhatsApp se o seu está na lista.</p></details>
+          <details><summary>Posso acompanhar a internação?</summary><p>Você recebe notícias e fotos todos os dias e pode visitar no horário combinado.</p></details>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Contato ===== -->
+    <section class="secao secao-verde" id="contato">
+      <div class="wrap contato">
+        <div>
+          <p class="rotulo rotulo-claro">Contato</p>
+          <h2>Agende a consulta do seu pet.</h2>
+          <ul class="contato-lista">
+            <li><span>Endereço</span>Rua Exemplo · Batel, Curitiba</li>
+            <li><span>Horários</span>Consultas de segunda a sábado, das 8h às 20h<br />Plantão 24h todos os dias</li>
+            <li><span>E-mail</span>contato@exemplovet.example</li>
+          </ul>
+          <div class="mapa"><iframe title="Mapa da região da clínica" src="https://www.google.com/maps?q=Batel,+Curitiba+-+PR&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe></div>
+        </div>
+        <div class="form-caixa">
+          <!-- Gato que espia por cima do formulário: pisca e acena -->
+          <svg class="gato-espia" viewBox="0 0 200 110" aria-hidden="true">
+            <path d="M40 100 L52 30 L80 60 Z" fill="#3a3a3a"/><path d="M160 100 L148 30 L120 60 Z" fill="#3a3a3a"/>
+            <path d="M54 42 L76 62 L60 70 Z" fill="#f4a6a0"/><path d="M146 42 L124 62 L140 70 Z" fill="#f4a6a0"/>
+            <ellipse cx="100" cy="100" rx="66" ry="52" fill="#4a4a4a"/>
+            <g class="olhos-gato"><ellipse cx="76" cy="88" rx="9" ry="11" fill="#c9e86b"/><ellipse cx="124" cy="88" rx="9" ry="11" fill="#c9e86b"/><ellipse cx="76" cy="89" rx="3" ry="9" fill="#111"/><ellipse cx="124" cy="89" rx="3" ry="9" fill="#111"/></g>
+            <path d="M95 102 L105 102 L100 108 Z" fill="#f4a6a0"/>
+            <g class="pata-gato"><ellipse cx="40" cy="104" rx="14" ry="10" fill="#4a4a4a"/></g>
+            <ellipse cx="160" cy="104" rx="14" ry="10" fill="#4a4a4a"/>
+          </svg>
+          <form class="form" id="formContato" novalidate>
+            <h3>Agendar pelo WhatsApp</h3>
+            <label>Seu nome<input type="text" name="nome" required autocomplete="name" /></label>
+            <div class="form-dupla">
+              <label>Nome do pet<input type="text" name="pet" required /></label>
+              <label>Espécie<select name="especie"><option>Cachorro</option><option>Gato</option><option>Outro</option></select></label>
+            </div>
+            <label>Serviço<select name="servico"><option>Consulta</option><option>Vacina</option><option>Exames</option><option>Cirurgia</option><option>Banho e tosa</option></select></label>
+            <label>Melhor dia e horário<input type="text" name="quando" placeholder="Ex.: sábado de manhã" /></label>
+            <button type="submit" class="btn btn-cheio">Enviar pelo WhatsApp</button>
+            <p class="form-aviso" id="formAviso" role="status"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="rodape">
+    <div class="wrap rodape-linha">
+      <a href="#inicio" class="logo logo-claro"><svg class="logo-pata" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="20" fill="currentColor"/><g fill="#1d4b3a"><ellipse cx="20" cy="25" rx="7" ry="6"/><circle cx="11.5" cy="17" r="3.2"/><circle cx="16.5" cy="11.5" r="3.2"/><circle cx="23.5" cy="11.5" r="3.2"/><circle cx="28.5" cy="17" r="3.2"/></g></svg><span>Exemplo<b>Vet</b></span></a>
+      <p>Site de demonstração: clínica, equipe e dados fictícios. Fotos: Unsplash.</p>
+      <a data-link="instagram" href="#" target="_blank" rel="noopener">Instagram</a>
+    </div>
+  </footer>
+
+  <a class="zap" data-link="whatsapp" href="#" target="_blank" rel="noopener" aria-label="Conversar no WhatsApp">
+    <svg viewBox="0 0 32 32" width="28" height="28" aria-hidden="true"><path fill="#fff" d="M16 3a13 13 0 0 0-11.2 19.6L3 29l6.6-1.7A13 13 0 1 0 16 3zm0 23.6a10.6 10.6 0 0 1-5.4-1.5l-.4-.2-3.9 1 1-3.8-.2-.4A10.6 10.6 0 1 1 16 26.6zm5.8-7.9c-.3-.2-1.9-.9-2.2-1s-.5-.2-.7.2-.8 1-1 1.2-.4.2-.7.1a8.7 8.7 0 0 1-4.3-3.8c-.3-.6.3-.5 1-1.7.1-.2 0-.4 0-.5l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6a1.2 1.2 0 0 0-.9.4 3.7 3.7 0 0 0-1.1 2.7 6.4 6.4 0 0 0 1.3 3.4 14.6 14.6 0 0 0 5.6 5c2.1.9 2.9 1 4 .8a3.4 3.4 0 0 0 2.2-1.6 2.8 2.8 0 0 0 .2-1.6c-.1-.1-.3-.2-.6-.3z"/></svg>
+  </a>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
